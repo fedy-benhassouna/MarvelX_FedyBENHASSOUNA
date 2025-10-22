@@ -1,0 +1,305 @@
+{
+  "approval_rules": [
+    {
+      "rule_id": "APR-001",
+      "rule": "Claims are approvable if there is a clear medical emergency that coincides with the date of the missed travel, supported by hospitalization or medical intervention.",
+      "examples": [
+        "claim_3",
+        "claim_11",
+        "claim_12",
+        "claim_16",
+        "claim_19",
+        "claim_5",
+        "claim_9"
+      ],
+      "priority": "high"
+    },
+    {
+      "rule_id": "APR-002",
+      "rule": "Tolerate minor name OCR/typing differences: if the claimant name in the description and the name extracted from a supporting document differ by exactly one character (Levenshtein distance == 1), accept them as the same person and APPROVE the claim (provided other documentation requirements are satisfied).",
+      "examples": [
+        "claim_3",
+        "claim_11"
+      ],
+      "priority": "medium"
+    }
+  ],
+  "denial_rules": [
+    {
+      "rule_id": "DEN-001",
+      "category": "missing_documentation",
+      "rule": "Claims are denied if medical documentation is missing or not provided.",
+      "check": "Verify if any medical document is attached to the claim.",
+      "examples": [
+        "claim_1",
+        "claim_25"
+      ],
+      "keywords_to_detect": [
+        "medical document missing"
+      ]
+    },
+    {
+      "rule_id": "DEN-001A",
+      "category": "missing_documentation",
+      "rule": "Claims are denied if we only find the booking confirmation and we find the medical documentation.",
+      "check": "Verify if any medical document is attached to the claim.",
+      "examples": [],
+      "keywords_to_detect": [
+        "medical document missing"
+      ]
+    },
+    {
+      "rule_id": "DEN-002",
+      "category": "health_status",
+      "rule": "Claims are denied if the medical certificate states the person is healthy.",
+      "check": "Check the content of the medical certificate for health status.",
+      "examples": [
+        "claim_10",
+        "claim_14",
+        "claim_22"
+      ],
+      "keywords_to_detect": [
+        "medical certificate states the person is healthy"
+      ]
+    },
+    {
+      "rule_id": "DEN-003",
+      "category": "invalid_document",
+      "rule": "Claims are denied if the name of the owner is obscured or does not exist in the medical records but exists in the description, OR if the name is obscured in the medical document and visible initials do not correspond.",
+      "check": "Verify if the name on the document matches the claimant's name.",
+      "examples": [
+        "claim_15",
+        "claim_4"
+      ],
+      "keywords_to_detect": [
+        "name is obscured",
+        "name is redacted"
+      ]
+    },
+    {
+      "rule_id": "DEN-004",
+      "category": "fraud_indicator",
+      "rule": "Claims are denied if the document appears photoshopped or suspicious.",
+      "check": "Analyze the document for signs of digital alteration or inconsistencies.",
+      "examples": [
+        "claim_7"
+      ],
+      "keywords_to_detect": [
+        "photoshopped",
+        "suspicious"
+      ]
+    },
+    {
+      "rule_id": "DEN-005",
+      "category": "wrong_format",
+      "rule": "Claims are denied if the medical document is in an unacceptable format.",
+      "check": "Ensure the document is not in plain text form.",
+      "examples": [
+        "claim_8"
+      ],
+      "keywords_to_detect": [
+        "text form"
+      ]
+    },
+    {
+      "rule_id": "DEN-006",
+      "category": "not_covered",
+      "rule": "Claims are denied if the reason for missing the appointment is not covered by the policy.",
+      "check": "Cross-reference the reason for claim with policy coverage.",
+      "examples": [
+        "claim_2"
+      ],
+      "keywords_to_detect": [
+        "missed the medical appointment is not covered"
+      ]
+    },
+    {
+      "rule_id": "DEN-007",
+      "category": "invalid_document",
+      "rule": "Claims are denied if the name on the medical document is obscured and visible initials do not correspond to the claimant.",
+      "check": "Compare the full name and any initials on the document with the claimant's name in the description; flag as invalid if the document's name is redacted/obscured or initials do not match.",
+      "examples": [
+        "claim_15"
+      ],
+      "keywords_to_detect": [
+        "name is obscured",
+        "initials do not correspond",
+        "name is redacted"
+      ]
+    },
+    {
+      "rule_id": "DEN-008",
+      "category": "invalid_document",
+      "rule": "Claimant name does not match name on medical certificate.",
+      "check": "Compare the claimant name in the claim description or booking with the name on the medical certificate; if they refer to different persons, DENY the claim.",
+      "examples": [],
+      "keywords_to_detect": [
+        "name does not match",
+        "different name on certificate",
+        "name mismatch medical certificate"
+      ]
+    },
+    {
+      "rule_id": "DEN-009",
+      "category": "invalid_document",
+      "rule": "Claimant name mismatch between description and medical certificate.",
+      "check": "Flag and DENY if the claimant name in the description differs from the name on the medical certificate beyond minor OCR/typo differences (see APR-002 for 1-char tolerance).",
+      "examples": [],
+      "keywords_to_detect": [
+        "claimant name mismatch",
+        "name mismatch description medical certificate",
+        "name differs"
+      ]
+    },
+    {
+      "rule_id": "DEN-010",
+      "category": "invalid_document",
+      "rule": "Name obscured in the medical document and visible initials do not correspond to the claimant.",
+      "check": "If the full name on the medical document is obscured/redacted and any visible initials or fragments do not match the claimant's name in the description or booking (beyond minor OCR/typo tolerance), DENY the claim.",
+      "examples": [],
+      "keywords_to_detect": [
+        "name obscured",
+        "name redacted",
+        "initials do not correspond",
+        "visible initials do not match",
+        "name fragment mismatch"
+      ]
+    },
+    {
+      "rule_id": "DEN-011",
+      "category": "date_discrepancy",
+      "rule": "Official stamp/seal date differs from the claimed illness/incident date by 14 days or more.",
+      "check": "Extract any official stamp or seal date from the supporting document (hospital/clinic stamp). Compare it to the claimed date of illness/incident (from the description or medical certificate). If the absolute difference is 14 days or more, DENY the claim.",
+      "examples": [],
+      "keywords_to_detect": [
+        "stamp date",
+        "seal date",
+        "stamp date mismatch",
+        "stamp date differs",
+        "stamp older",
+        "stamp newer",
+        "date discrepancy",
+        "14 days",
+        "two weeks"
+      ]
+    },
+    {
+      "rule_id": "DEN-012",
+      "category": "invalid_document",
+      "rule": "Claimant referenced only by initials (for example : R. G.)  in the medical certificate that do not correspond to the claimant's full name in the description/booking ( for example : Roy Hoffman).",
+      "check": "If the medical certificate only shows initials or an abbreviated name and those initials/abbreviation do not match the claimant's name in the claim description or booking (beyond reasonable initial/abbreviation conventions), DENY the claim.",
+      "examples": [],
+      "keywords_to_detect": [
+        "initials only",
+        "only initials",
+        "initials do not match",
+        "initials mismatch",
+        "abbreviated name",
+        "initials only on certificate",
+        "name abbreviated"
+      ]
+    }
+  ],
+  "uncertain_rules": [
+    {
+      "rule_id": "UNC-001",
+      "rule": "Claims are uncertain if there are discrepancies in document dates.(Date Mismatch)",
+      "examples": [
+        "claim_13",
+        "claim_23"
+      ],
+      "resolution": "Verify the correct dates with the issuing institution."
+    },
+    {
+      "rule_id": "UNC-002",
+      "rule": "Claims are uncertain if the medical certificate lacks a signature.",
+      "examples": [
+        "claim_20"
+      ],
+      "resolution": "Request a signed version of the medical certificate."
+    },
+    {
+      "rule_id": "UNC-003",
+      "rule": "Claims are uncertain if the medical appointment date is after the travel date.",
+      "examples": [
+        "claim_24"
+      ],
+      "resolution": "Clarify the timeline of events with the claimant."
+    },
+    {
+      "rule_id": "UNC-004",
+      "rule": "Claims are uncertain if the travel date is in the future and the medical condition is ongoing.",
+      "examples": [
+        "claim_6"
+      ],
+      "resolution": "Follow up closer to the travel date to confirm the claimant's condition."
+    },
+    {
+      "rule_id": "UNC-005",
+      "rule": "Claims are uncertain and require revalidation if the travel date is within approximately 2 weeks and the claimant is reported hospitalized or has an ongoing condition; the outcome may change closer to travel.",
+      "examples": [
+        "claim_6"
+      ],
+      "resolution": "Request an updated medical status or follow up closer to the travel date to confirm whether the claimant will be fit to travel."
+    },
+    {
+      "rule_id": "UNC-006",
+      "rule": "Claims are uncertain if supporting documents contain suspicious or inconsistent dating (for example an unexpected stamp date such as 17/11/2023) that conflicts with other records.",
+      "examples": [
+        "claim_13"
+      ],
+      "resolution": "Verify document dates and authenticity with the issuing institution; request clearer scans or corroborating documentation."
+    }
+   
+  ],
+  "document_validation": [
+    {
+      "rule_id": "DOC-001",
+      "document_type": "medical_certificate",
+      "requirement": "The document must have a clear name, date, and signature.",
+      "red_flags": [
+        "Name obscured",
+        "Signature missing",
+        "Date discrepancies"
+      ],
+      "examples": [
+        "claim_15",
+        "claim_20"
+      ]
+    },
+    {
+      "rule_id": "DOC-002",
+      "document_type": "medical_certificate",
+      "requirement": "The document must be in a formal format, not plain text.",
+      "red_flags": [
+        "Document in text form"
+      ],
+      "examples": [
+        "claim_8"
+      ]
+    }
+  ],
+  "fraud_patterns": [
+    {
+      "pattern_id": "FRD-001",
+      "description": "Documents that appear digitally altered or have inconsistent information.",
+      "indicators": [
+        "Photoshopped stamps",
+        "Missing discharge dates"
+      ],
+      "examples": [
+        "claim_7"
+      ]
+    }
+  ],
+  "special_cases": [
+    {
+      "case_id": "SPC-001",
+      "scenario": "Claim involves a future travel date with an ongoing medical condition.",
+      "decision": "Monitor the situation and reassess closer to the travel date.",
+      "examples": [
+        "claim_6"
+      ]
+    }
+  ]
+}

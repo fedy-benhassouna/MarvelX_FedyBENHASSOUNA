@@ -1,0 +1,128 @@
+{
+  "claim X": {
+    "decision": "APPROVE",
+    "explanation": "All required documents are present and match the claim details.",
+    "claim_description": "Original Description:\nHi,\n\nI\u2019m submitting a claim for a missed domestic flight on 25 January 2023. I had a severe migraine attack that day and had to go to the Hospital around noon. I was advised to rest for at least 12 hours due to the side effects of the treatment.\n\nThe episode was triggered by food I\u2019m allergic to, which I had unknowingly eaten a day earlier. I\u2019ve attached the doctor\u2019s note confirming the consultation and the prescribed rest. Unfortunately, I was not able to make it to the airport in time for my flight.\n\nPlease let me know if you need anything else from my side. Thanks.\n\nCristina Carhuayo Freire ",
+    "processed_documents": [
+      {
+        "filename": "medical 3.webp",
+        "type": "medical_certificate",
+        "text": "[EXTRACTED TEXT]\nHO\nHOSPITAL VOZANDES QUITO\n\"A la gloria de Dios y al servicio del Ecuador\"\n\nVillalengua Oe2-37 y Av. 10 de Agosto\nPbx: 3971 000 Fax: 2944 998\n\nQuito, DM, 25 de Enero de 2023\n\nCERTIFICADO MEDICO\n\nEl/la paciente: CRISTINA VANESSA CARHUAYO FREIRE\nCedula / Pasaporte: 1753900586, Historia Cl\u00ednico: 72194601\nest\u00e1 siendo atendido / a en: MEDICINA GENERAL de esta casa de salud.\nDiagnostico (s): MIGRA\u00d1A SEVERA\n\nHora de Ingreso : 11:45\nHora de Salida : 12:52\n\nA petici\u00f3n del interesado, certifico haber atendido el d\u00eda 25 de Enero de 2023, a la Se\u00f1orita\nCRISTINA VANESSA CARHUAYO FREIRE, de 20 a\u00f1os de edad, con c\u00e9dula de\nciudadan\u00eda 1753900586, qui\u00e9n se present\u00f3 a consulta con un cuadro cl\u00ednico por dolor de cabeza\nen la parte superior derecha y enrojecimiento por ingerir alimentos de antecedencia al\u00e9rgica y\npicor de los ojos.\n\nManteniendo reposo por 12 Horas por efectos secundarios de la Medicina Adquirida.\nPuede hacerse uso del presente certificado de la mejor manera.\n\nAtentamente:\n\nDr. Fernando Roca\nMEDICO GENERAL\n\nDirecci\u00f3n: Av. San Francisco N39-19 y Av. Am\u00e9rica /Tel\u00e9fonos.: (593) 02 2276 404 / 02 2253 8602 / 02 2279 838 Ext. 160 / Correo:\ng-clinic@hcjb.org.ec / Horario: Lunes a viernes de 7:30-18:30 S\u00e1bados de 7:30-13:00 / Director: Dr.Patricio Flores\n\n[DOCUMENT VALIDATION]\nStamp/Seal: NO\nSignature: YES\n\n[FORM SELECTIONS]\nNo form selections detected",
+        "preview": "[EXTRACTED TEXT] HO HOSPITAL VOZANDES QUITO \"A la gloria de Dios y al servicio del Ecuador\"  Villalengua Oe2-37 y Av. 10 de Agosto Pbx: 3971 000 Fax: 2944 998  Quito, DM, 25 de Enero de 2023  CERTIFIC..."
+      },
+      {
+        "filename": "supporting1.md",
+        "type": "booking_confirmation",
+        "text": "**Current date is: 2023-01-26**\n\n**Name**: Cristina Vanessa Carhuayo Freire  \n**Booking Ref**: LAE-7318824  \n**Price**: \u20ac88  \n**Flight**: LA1353  \n**Operator**: LATAM Ecuador  \n**Departure**: 2023-01-25 15:10 (local)  \n**From**: Mariscal Sucre International Airport (UIO)  \n**To**: Jos\u00e9 Joaqu\u00edn de Olmedo International Airport (GYE)  \n**Seat**: 8D (Economy Class)  \n**Fare Type**: Promo Plus  \n**Booked on**: 2022-11-04 10:21\n",
+        "preview": "**Current date is: 2023-01-26**  **Name**: Cristina Vanessa Carhuayo Freire   **Booking Ref**: LAE-7318824   **Price**: \u20ac88   **Flight**: LA1353   **Operator**: LATAM Ecuador   **Departure**: 2023-01-..."
+      }
+    ],
+    "timestamp": "2025-10-22T22:36:22.394587",
+    "claim_id": "claim X"
+  },
+  "claim A": {
+    "decision": "DENY",
+    "explanation": "Missing medical certificate for the medical emergency claim.",
+    "claim_description": "Original Description:\nI was unable to check in at Ganga Vatika Boutique Hotel in Rishikesh on March 25, 2024, due to a sudden medical emergency involving my daughter, who experienced a severe allergic reaction the night before our scheduled departure.\n\nWe had to seek immediate medical attention, and as a result, we had to cancel our travel plans entirely. I understand the booking was listed as non-refundable, but given the unforeseen nature of the situation, I am kindly requesting a refund or partial compensation.\n\nSincerely,\nThomas Becker\n",
+    "processed_documents": [
+      {
+        "filename": "booking confirmation 2.png",
+        "type": "booking_confirmation",
+        "text": "[EXTRACTED TEXT]\nBooking.com\n\nBooking confirmation\nCONFIRMATION NUMBER: 2767.038.327\nPIN CODE: 1378\n\nGanga Vatika Boutique Hotel, Rishikesh\nAddress:C27, Ganga Vatika-2 Muni-ki-reti, Rishikesh, Rishikesh, 249201, India\nPhone: +91 97201 67492\nGPS coordinates: N 030\u00b0 7.349, E 78\u00b0 18.476\n\nCHECK-IN\n25\nMARCH\nThursday\nfrom 13:00\n\nCHECK-OUT\n28\nMARCH\nSunday\nuntil 12:00\n\nROOMS\nNIGHTS\n1/3\n\nYOUR GROUP\n2 adults, 1 child (5\nyears old)\n\nPRICE\n1 room\nGoods & services tax\nPrice\n(for 2 guests)\n\n\u20b9 6,210\n\u20b9 745.20\n\u20b9 6,955.20\n\nThe final price shown is the amount you will pay to the property.\nBooking.com does not charge guests any reservation, administration or other fees.\nYour card issuer may charge you a foreign transaction fee.\n\nPayment information\nThe property will charge you:\nThis property accepts the following forms of payment: American Express, Visa, Mastercard, Maestro\n\nAdditional information\nPlease note that additional supplements (e.g. extra bed) are not added in this total.\nIf you don't show up or cancel, applicable taxes may still be charged by the property.\nPlease remember to read the Important information below, as this may contain important details not mentioned here.\n\nPracheen\nBhadrakali Mandir\nHerbal Park\nOmkarananda Institute\nof Management and\nTechnology\nGanga Vatika\n\u0917\u0902\u0917\u093e\n\u0935\u093e\nRiver Ganga\nShatrughna Temple\n\u0917\u0940\u0924\u093e \u092d\u0935\u0928\nGita Bhawan\n\u0936\u094d\u0930\u0940\nGanga Nivash\nSwarg Ashram\nParmarth Niketan Ashram\n muni ki reti\n\u092e\u0941\u0928\u093f \u0915\u0940 \u0930\u0947\u0924\u0940\n)\n)\n)\nGoverdhan Dham\nGovardhan Dham\n)\n)\n)\nGanges\nSachcha Dham Ashram\nMAPS\n)\n)\n)\nBadirmath Temple\nMap data \u00a92021\n\nSuper Deluxe Double Room\nGuest name: naveen kumar\nNumber of guests: 2 adults, 1 child (5 years old)\nMeal Plan:\nStart your day with breakfast for \u20b9 200 per guest, per night. Contact the property for details.\nRefuel with lunch for \u20b9 300 per guest, per night. Contact the property for details.\nDine in for \u20b9 250 per guest, per night. Contact the property for details.\n\nPrivate bathroom \u2022 Balcony \u2022 View \u2022 Free toiletries \u2022 Shower \u2022 Air conditioning \u2022 Toilet \u2022 Sofa \u2022 Hardwood or parquet floors \u2022 Towels \u2022 Socket near the bed \u2022 Tile/marble floor \u2022 Desk \u2022 Seating Area \u2022 Refrigerator \u2022 Mosquito net \u2022 Ironing facilities \u2022 Interconnected room(s) available \u2022 Microwave \u2022 Fan \u2022 Electric kettle \u2022 Wardrobe or closet \u2022 Clothes rack \u2022 Toilet paper \u2022 Board games/puzzles \u2022 Books, DVDs, or music for children \u2022 Single-room air conditioning for guest accommodation \u2022 Hand sanitiser\nBed Size(s): 1 large double bed (151-180cm wide)\n\nPrepayment:\nYou will be charged a prepayment of\nthe total price at any time.\n\nCancellation policy:\nNon-refundable\n\nCancellation cost:\nuntil 24 March 2021 23:59 [IST] : \u20b9 6,210\nThis is a low rate - no money back\nreservation. If you choose to cancel\nyou will not be refunded. Changing\nthe dates of your stay is not possible.\n\n[DOCUMENT VALIDATION]\nStamp/Seal: NO\nSignature: NO\n\n[FORM SELECTIONS]\nNo form selections detected",
+        "preview": "[EXTRACTED TEXT] Booking.com  Booking confirmation CONFIRMATION NUMBER: 2767.038.327 PIN CODE: 1378  Ganga Vatika Boutique Hotel, Rishikesh Address:C27, Ganga Vatika-2 Muni-ki-reti, Rishikesh, Rishike..."
+      },
+      {
+        "filename": "supporting1.md",
+        "type": "supporting_document",
+        "text": "**Current date is: 2024-04-25**\n",
+        "preview": "**Current date is: 2024-04-25**\n"
+      }
+    ],
+    "timestamp": "2025-10-22T02:04:07.382103",
+    "claim_id": "claim A"
+  },
+  "claim W": {
+    "decision": "APPROVE",
+    "explanation": "All required documents are present and match the claim details.",
+    "claim_description": "Original Description:\nHi,\n\nI\u2019m submitting a claim for a missed domestic flight on 25 January 2023. I had a severe migraine attack that day and had to go to the Hospital around noon. I was advised to rest for at least 12 hours due to the side effects of the treatment.\n\nThe episode was triggered by food I\u2019m allergic to, which I had unknowingly eaten a day earlier. I\u2019ve attached the doctor\u2019s note confirming the consultation and the prescribed rest. Unfortunately, I was not able to make it to the airport in time for my flight.\n\nPlease let me know if you need anything else from my side. Thanks.\n\nCristina Carhuayo Freire ",
+    "processed_documents": [
+      {
+        "filename": "medical 3.webp",
+        "type": "medical_certificate",
+        "text": "[EXTRACTED TEXT]\nHO\nHOSPITAL VOZANDES QUITO\n\"A la gloria de Dios y al servicio del Ecuador\"\n\nVillalengua Oe2-37 y Av. 10 de Agosto\nPbx: 3971 000 Fax: 2944 998 Quito, DM, 25 de Enero de 2023\n\nCERTIFICADO MEDICO\n\nEl / la paciente: CRISTINA VANESSA CARHUAYO FREIRE\nCedula / Pasaporte: 1753900586 , Historia Cl\u00ednico: 72194601\nest\u00e1 siendo atendido / a en: MEDICINA GENERAL de esta casa de salud.\nDiagnostico (s): MIGRANA SEVERA\n\nHora de Ingreso : 11:45\nHora de Salida : 12:52\n\nA petici\u00f3n del interesado, certifico haber atendido el d\u00eda 25 de Enero de 2023, a la Se\u00f1orita\nCRISTINA VANESSA CARHUAYO FREIRE, de 20 a\u00f1os de edad, con c\u00e9dula de\nciudadan\u00eda 1753900586, qui\u00e9n se present\u00f3 a consulta con un cuadro cl\u00ednico por dolor de cabeza\nen la parte superior derecha y enrojecimiento por ingerir alimentos de antecedencia al\u00e9rgica y\npicor de los ojos.\n\nManteniendo reposo por 12 Horas por efectos secundarios de la Medicina Adquirida.\nPuede hacerse uso del presente certificado de la mejor manera.\n\nAtentamente:\n\nDr. Fernando Roca\nMEDICO GENERAL\n\nDirecci\u00f3n: Av. San Francisco N39-19 y Av. Am\u00e9rica /Tel\u00e9fonos.: (593) 02 2276 404 / 02 2253 8602 / 02 2279 838 Ext. 160 / Correo:\ng-clinic@hcjb.org.ec / Horario: Lunes a viernes de 7:30-18:30 S\u00e1bados de 7:30-13:00 / Director: Dr.Patricio Flores\n\n[DOCUMENT VALIDATION]\nStamp/Seal: NO\nSignature: YES\n\n[FORM SELECTIONS]\nNo form selections detected",
+        "preview": "[EXTRACTED TEXT] HO HOSPITAL VOZANDES QUITO \"A la gloria de Dios y al servicio del Ecuador\"  Villalengua Oe2-37 y Av. 10 de Agosto Pbx: 3971 000 Fax: 2944 998 Quito, DM, 25 de Enero de 2023  CERTIFICA..."
+      },
+      {
+        "filename": "supporting1.md",
+        "type": "booking_confirmation",
+        "text": "**Current date is: 2023-01-26**\n\n**Name**: Cristina Vanessa Carhuayo Freire  \n**Booking Ref**: LAE-7318824  \n**Price**: \u20ac88  \n**Flight**: LA1353  \n**Operator**: LATAM Ecuador  \n**Departure**: 2023-01-25 15:10 (local)  \n**From**: Mariscal Sucre International Airport (UIO)  \n**To**: Jos\u00e9 Joaqu\u00edn de Olmedo International Airport (GYE)  \n**Seat**: 8D (Economy Class)  \n**Fare Type**: Promo Plus  \n**Booked on**: 2022-11-04 10:21\n",
+        "preview": "**Current date is: 2023-01-26**  **Name**: Cristina Vanessa Carhuayo Freire   **Booking Ref**: LAE-7318824   **Price**: \u20ac88   **Flight**: LA1353   **Operator**: LATAM Ecuador   **Departure**: 2023-01-..."
+      }
+    ],
+    "timestamp": "2025-10-22T22:57:50.367849",
+    "claim_id": "claim W"
+  },
+  "claim D": {
+    "decision": "APPROVE",
+    "explanation": "Valid medical certificate and booking proof provided for medical claim.",
+    "claim_description": "Original Description:\nBonjour,\n\nJe souhaite soumettre une demande de remboursement concernant un stage sportif auquel ma fille, Lily Fang, devait participer en septembre 2018. Malheureusement, en raison d\u2019un probl\u00e8me m\u00e9dical soudain, elle n'a pas pu prendre part aux activit\u00e9s.\n\nNous avions pay\u00e9 l'int\u00e9gralit\u00e9 du montant de 450 \u20ac \u00e0 l'avance pour un stage incluant des cours de cano\u00eb-kayak. Cependant, le 5 septembre 2018, le Dr Sylvie a d\u00e9livr\u00e9 un certificat m\u00e9dical indiquant que Lily FANG ne pouvait pas pratiquer d'activit\u00e9s physiques, y compris le cano\u00eb en comp\u00e9tition, pour des raisons de sant\u00e9 (\"cause \u00e0 pied\").\n\nEn cons\u00e9quence, Lily Fang a manqu\u00e9 l'int\u00e9gralit\u00e9 du stage et n\u2019a re\u00e7u aucun remboursement de l'organisateur malgr\u00e9 nos d\u00e9marches.\n\nJe joins \u00e0 cette r\u00e9clamation le certificat m\u00e9dical du Dr Sylvie comme preuve de son incapacit\u00e9 \u00e0 participer.\n\nJe sollicite donc le remboursement pr\u00e9vu dans ma police d'assurance au titre des \"activit\u00e9s manqu\u00e9es pour cause de maladie\".\n\nMerci de prendre en compte ma demande.\n\nCordialement,\nCamille Martin",
+    "processed_documents": [
+      {
+        "filename": "French_medical_1.webp",
+        "type": "supporting_document",
+        "text": "[EXTRACTED TEXT]\nDocteur Sylvie LOSSEROY\n01 - M\u00e9decine G\u00e9n\u00e9rale Conventionn\u00e9\n11, rue Montigny\n21000 DIJON\n21 1 026687 | 0-1-24-1\n\nA Dgen\nLe 5/9/18\n\nCertificat m\u00e9dical\n\nJe soussign\u00e9(e), Docteur LOSSEROY.\nCertifie que : Mr, Mme, l'enfant FANG lily.\n\nDoit \u00eatre dispens\u00e9 d'\u00e9ducation physique et sportive\n\nPendant jours, \u00e0 compter du\n\nNe pr\u00e9sente actuellement aucune contre-indication apparente\n\u00e0 la pratique du sport suivant Course \u00e0 Red,\n\ny compris en comp\u00e9tition.\n\nNe pr\u00e9sente actuellement aucun signe cliniquement d\u00e9celable d'affection contagieuse.\n\nEst apte \u00e0 la vie en collectivit\u00e9.\n\nNe pourra fr\u00e9quenter l'\u00e9cole pendant jours\n\u00e0 compter du et ce jusqu'au\n\nEst malade. La pr\u00e9sence de sa m\u00e8re/son p\u00e8re\nest indispensable aupr\u00e8s de lui pendant jours,\n\u00e0 compter du et ce jusqu'au\n\nSignature\n\n[DOCUMENT VALIDATION]\nStamp/Seal: NO\nSignature: YES\n\n[FORM SELECTIONS]\n- Ne pr\u00e9sente actuellement aucune contre-indication apparente\n- y compris en comp\u00e9tition.",
+        "preview": "[EXTRACTED TEXT] Docteur Sylvie LOSSEROY 01 - M\u00e9decine G\u00e9n\u00e9rale Conventionn\u00e9 11, rue Montigny 21000 DIJON 21 1 026687 | 0-1-24-1  A Dgen Le 5/9/18  Certificat m\u00e9dical  Je soussign\u00e9(e), Docteur LOSSERO..."
+      },
+      {
+        "filename": "internal ticket data.md",
+        "type": "booking_confirmation",
+        "text": "**Current date is: 2018-10-20**\n\nSports camp ticket booking confirmation:  \nName: Lily Fang  \nBooking Ref: TCK-44562283  \nPrice: \u20ac450 (paid)  \nDate: 2018-09-07\n",
+        "preview": "**Current date is: 2018-10-20**\n\nSports camp ticket booking confirmation:  \nName: Lily Fang  \nBooking Ref: TCK-44562283  \nPrice: \u20ac450 (paid)  \nDate: 2018-09-07\n"
+      }
+    ],
+    "timestamp": "2025-10-22T22:42:31.900638",
+    "claim_id": "claim D"
+  },
+  "claim E": {
+    "decision": "DENY",
+    "explanation": "Medical certificate lacks required details; checkbox indicates no contraindication.",
+    "claim_description": "Original Description:\nBonjour,\n\nJe souhaite soumettre une demande de remboursement concernant un stage sportif auquel ma fille, Lily Fang, devait participer en septembre 2018. Malheureusement, en raison d\u2019un probl\u00e8me m\u00e9dical soudain, elle n'a pas pu prendre part aux activit\u00e9s.\n\nNous avions pay\u00e9 l'int\u00e9gralit\u00e9 du montant de 450 \u20ac \u00e0 l'avance pour un stage incluant des cours de cano\u00eb-kayak. Cependant, le 5 septembre 2018, le Dr Sylvie a d\u00e9livr\u00e9 un certificat m\u00e9dical indiquant que Lily FANG ne pouvait pas pratiquer d'activit\u00e9s physiques, y compris le cano\u00eb en comp\u00e9tition, pour des raisons de sant\u00e9 (\"cause \u00e0 pied\").\n\nEn cons\u00e9quence, Lily Fang a manqu\u00e9 l'int\u00e9gralit\u00e9 du stage et n\u2019a re\u00e7u aucun remboursement de l'organisateur malgr\u00e9 nos d\u00e9marches.\n\nJe joins \u00e0 cette r\u00e9clamation le certificat m\u00e9dical du Dr Sylvie comme preuve de son incapacit\u00e9 \u00e0 participer.\n\nJe sollicite donc le remboursement pr\u00e9vu dans ma police d'assurance au titre des \"activit\u00e9s manqu\u00e9es pour cause de maladie\".\n\nMerci de prendre en compte ma demande.\n\nCordialement,\nCamille Martin",
+    "processed_documents": [
+      {
+        "filename": "French_medical_1.webp",
+        "type": "supporting_document",
+        "text": "[EXTRACTED TEXT]\nDocteur Sylvie LOSSEROY\n01 - M\u00e9decine G\u00e9n\u00e9rale Conventionn\u00e9\n11, rue Montigny\n21000 DIJON\n21 1 02668 7 I 0-1-24-1\n\nCertificat m\u00e9dical\n\nJe soussign\u00e9(e), Docteur LOSSEROY\n\nCertifie que : Mr, Mme, l'enfant FANG lily\n\nDoit \u00eatre dispens\u00e9 d'\u00e9ducation physique et sportive\nPendant jours, \u00e0 compter du\n\nNe pr\u00e9sente actuellement aucune contre-indication apparente\n\u00e0 la pratique du sport suivant Course \u00e0 Red,\ny compris en comp\u00e9tition.\n\nNe pr\u00e9sente actuellement aucun signe cliniquement d\u00e9celable d'affection contagieuse.\n\nEst apte \u00e0 la vie en collectivit\u00e9.\n\nNe pourra fr\u00e9quenter l'\u00e9cole pendant jours\n\u00e0 compter du et ce jusqu'au\n\nEst malade. La pr\u00e9sence de sa m\u00e8re/son p\u00e8re\nest indispensable aupr\u00e8s de lui pendant jours,\n\u00e0 compter du et ce jusqu'au\n\nSignature\n\nLe 5/9/18\n\n[DOCUMENT VALIDATION]\nStamp/Seal: NO\nSignature: YES\n\n[FORM SELECTIONS]\n- Ne pr\u00e9sente actuellement aucune contre-indication apparente (checkbox marked with a tick)\n- y compris en comp\u00e9tition. (checkbox marked with a tick)",
+        "preview": "[EXTRACTED TEXT] Docteur Sylvie LOSSEROY 01 - M\u00e9decine G\u00e9n\u00e9rale Conventionn\u00e9 11, rue Montigny 21000 DIJON 21 1 02668 7 I 0-1-24-1  Certificat m\u00e9dical  Je soussign\u00e9(e), Docteur LOSSEROY  Certifie que :..."
+      },
+      {
+        "filename": "internal ticket data.md",
+        "type": "booking_confirmation",
+        "text": "**Current date is: 2018-10-20**\n\nSports camp ticket booking confirmation:  \nName: Lily Fang  \nBooking Ref: TCK-44562283  \nPrice: \u20ac450 (paid)  \nDate: 2018-09-07\n",
+        "preview": "**Current date is: 2018-10-20**\n\nSports camp ticket booking confirmation:  \nName: Lily Fang  \nBooking Ref: TCK-44562283  \nPrice: \u20ac450 (paid)  \nDate: 2018-09-07\n"
+      }
+    ],
+    "timestamp": "2025-10-22T22:55:35.558173",
+    "claim_id": "claim E"
+  },
+  "claim K": {
+    "decision": "DENY",
+    "explanation": "Medical certificate date is 3 days after travel date; exceeds 14-day rule.",
+    "claim_description": "Original Description:\nTo whom it may concern,\n\nI am writing to request a refund for a train journey I was unable to take on February 2, 2017, due to a medical issue that worsened the day before travel.\n\nWhile I did not seek medical attention immediately, the following day I visited the Hospital General Docente Calder\u00f3n in Quito and was diagnosed with sinusitis (ICD-10: J66). I had been experiencing symptoms for several days, but on the morning of the trip, I felt too unwell to travel and made the difficult decision to stay home.\n\nThe medical certificate issued by Dr. Elizabeth Cueva confirms my condition and the consultation on February 5, 2017. I understand the appointment was not on the same day as the scheduled trip, but I hope you will consider the documentation as valid support for my request. The illness clearly impacted my ability to travel.\n",
+    "processed_documents": [
+      {
+        "filename": "Spanish_medical_12.webp",
+        "type": "supporting_document",
+        "text": "[EXTRACTED TEXT]\nm p\nMinisterio\nde Salud P\u00fablica\nHOSPITAL GENERAL DOCENTE CALDERON\n\nCERTIFICADO MEDICO\n\nQuito, 05 de febrero del 2017\n\nCertifico, que la se\u00f1or: GUANOTU\u00d1A TOALOMBO JORDY\nSTALIN, con numero de cedula: 1751406131, con HCL\n1410,acude al, HOSPITAL GENERAL DOCENTE\nCALDERON HIERRO a la \u00e1rea de MEDICINA GENERAL ,\ncon diagn\u00f3stico de SINUSITIS CIE 10 (J 66), finalidad de\ndar a conocer que la paciente tuvo cita desde las 11:45 AM\nhasta las 1:30 PM\nMinisterio\nde Salud Publica\n\nHOSPITAL GENERAL DOCENTE CALDERON\nHOSPITAL DOCENTE CALDERON\nMED, GENERAL,\nDra. Elizabeth Cueva\n\nDra. ELIZABETH CUEVA\nHOSPITAL GENERAL DOCENTE CALDERON\n\n[DOCUMENT VALIDATION]\nStamp/Seal: YES\nSignature: NO\n\n[FORM SELECTIONS]\nNo form selections detected",
+        "preview": "[EXTRACTED TEXT] m p Ministerio de Salud P\u00fablica HOSPITAL GENERAL DOCENTE CALDERON  CERTIFICADO MEDICO  Quito, 05 de febrero del 2017  Certifico, que la se\u00f1or: GUANOTU\u00d1A TOALOMBO JORDY STALIN, con num..."
+      },
+      {
+        "filename": "supporting1.md",
+        "type": "booking_confirmation",
+        "text": "**Current date is: 2017-02-21**\n\n**Name**: GUANOTU\u00d1A TOALOMBO JORDY STALIN  \n**Booking Ref**: TRN-11047622  \n**Price**: \u20ac29  \n**Train**: Tren Ecuador Expreso 302  \n**Operator**: Empresa de Ferrocarriles Ecuatorianos  \n**Departure**: 2017-02-02 08:00 (local)  \n**From**: Quito  \n**To**: Riobamba  \n**Seat**: Coach B, Seat 7A  \n**Fare Type**: Turista  \n**Booked on**: 2017-01-05 15:46  \n",
+        "preview": "**Current date is: 2017-02-21**  **Name**: GUANOTU\u00d1A TOALOMBO JORDY STALIN   **Booking Ref**: TRN-11047622   **Price**: \u20ac29   **Train**: Tren Ecuador Expreso 302   **Operator**: Empresa de Ferrocarril..."
+      }
+    ],
+    "timestamp": "2025-10-22T22:56:13.789890",
+    "claim_id": "claim K"
+  }
+}
